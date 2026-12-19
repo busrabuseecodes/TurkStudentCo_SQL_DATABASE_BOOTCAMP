@@ -86,16 +86,10 @@ Bu proje boyunca, SQL’in temel ve ileri kavramlarını pekiştirdim:
 
 Bu proje sadece bir ders ödevi değil, aynı zamanda veri yapıları ve ilişkisel modelleme konusunda derinlemesine öğrenme fırsatıydı. SQL’i gerçek anlamda “kavradım” diyebileceğim nadir projelerden biri oldu. Beni takip etmek ve projelerimi incelemek için:
 
-[![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bushranovaaa)  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bushranovaaa/)  
-[![Mail](https://img.shields.io/badge/E-posta-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kurtbusra956@gmail.com)  
+[![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/busrabuseecodes)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/busrabuseecodes/)  
+
 
 ---
 
-## ⚠️ Dikkat
 
-Bu proje, eğitim amacıyla hazırlanmış bir örnektir. Gerçek bir platformda kullanılmadan önce güvenlik, ölçeklenebilirlik ve performans açısından detaylı test ve geliştirmeler gerektirir.
-
----
-
-# İyi kodlamalar ve verimli öğrenmeler! 🚀
